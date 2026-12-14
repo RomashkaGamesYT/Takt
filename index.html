@@ -1621,6 +1621,453 @@
           transition: none !important;
         }
       }
+      /* Output selector and transport */
+      #volume {
+        display: inline-flex;
+        width: auto;
+        gap: 8px;
+        padding: 0 12px;
+        height: 38px;
+        border-radius: 10px;
+        background: #f2f5fb;
+        color: #343d54;
+        font-size: 13px;
+        font-weight: 560;
+      }
+      #volume:hover {
+        background: #e9efff;
+        color: var(--blue);
+      }
+      #volume svg {
+        width: 17px;
+        height: 17px;
+      }
+      #volume.noSound {
+        color: #c14050;
+      }
+      #dlg:has(#soundPanel) {
+        width: min(410px, 94vw);
+        padding: 22px 24px 18px;
+        border-radius: 21px;
+      }
+      #dlg:has(#soundPanel) .line {
+        margin: 0 0 10px;
+      }
+      #dlg:has(#soundPanel) h3 {
+        font-size: 21px;
+        letter-spacing: -0.7px;
+      }
+      #dlg:has(#soundPanel) #close {
+        border-radius: 50%;
+        background: var(--lite);
+        height: 30px;
+        width: 30px;
+      }
+      #soundPanel [hidden] {
+        display: none !important;
+      }
+      #soundPanel p {
+        font-size: 12px;
+        line-height: 1.52;
+        color: #656d80;
+      }
+      #soundPanel .warn {
+        color: #b44543;
+      }
+      .outputHeading,
+      .outputItem,
+      .meterLine,
+      #soundPanel summary {
+        display: flex;
+        align-items: center;
+      }
+      .outputHeading {
+        font-size: 12px;
+        color: #767e91;
+        min-height: 30px;
+        margin-bottom: 4px;
+      }
+      .outputHeading .b {
+        width: 29px;
+        height: 29px;
+        color: #697184;
+      }
+      .outputHeading svg,
+      #findAudio svg,
+      #resetAudio svg {
+        width: 16px;
+        height: 16px;
+      }
+      #outputs {
+        max-height: min(210px, 30dvh);
+        overflow: auto;
+      }
+      .outputItem {
+        width: 100%;
+        justify-content: start;
+        gap: 12px;
+        padding: 0 14px;
+        min-height: 46px;
+        border-radius: 11px;
+      }
+      .outputItem .cut {
+        flex: 1;
+      }
+      .outputItem.current {
+        color: #365cdb;
+        background: #edf2ff;
+      }
+      .outputItem.current .cut {
+        font-weight: 600;
+      }
+      #findAudio,
+      #resetAudio,
+      #allowAudio {
+        font-size: 13px;
+        color: #3d61df;
+        gap: 9px;
+      }
+      #findAudio {
+        margin-top: 6px;
+        min-height: 34px;
+        padding-inline: 12px;
+      }
+      #allowBlock {
+        padding: 1px 10px 2px;
+        border-radius: 10px;
+        background: #f7f8fb;
+        margin-top: 6px;
+      }
+      #allowBlock p {
+        margin: 9px 3px 1px;
+      }
+      #allowBlock button {
+        font-size: 12px;
+        padding: 0 4px;
+        margin-right: 10px;
+      }
+      #soundPanel hr {
+        margin: 14px 0 18px;
+      }
+      #soundPanel label {
+        font-size: 13px;
+        gap: 9px;
+        margin-bottom: 9px;
+      }
+      #soundPanel label > svg {
+        width: 17px;
+      }
+      #soundPanel input[type='range'] {
+        width: auto;
+        flex: 1;
+        min-width: 48px;
+        margin: 0 2px 0 8px;
+      }
+      #soundPanel .amount {
+        text-align: right;
+        width: 36px;
+      }
+      .meterLine {
+        gap: 10px;
+        font-size: 11px;
+        color: #6f778b;
+        line-height: 18px;
+      }
+      #peakLevel {
+        width: 42px;
+        text-align: right;
+      }
+      .soundMeter {
+        flex: 1;
+        overflow: hidden;
+        border-radius: 3px;
+        height: 7px;
+        background: #e9edf5;
+        mask: repeating-linear-gradient(90deg, #000 0 5px, transparent 5px 7px);
+      }
+      #meterFill {
+        width: 100%;
+        height: 100%;
+        transform-origin: left;
+        transform: scaleX(0);
+        background: linear-gradient(90deg, #5075f5 0 70%, #36aa98 86%, #e8a13f 96%);
+      }
+      #soundTest {
+        background: #4166ed;
+        height: 42px;
+        border-radius: 11px;
+        margin-top: 18px;
+      }
+      #soundTest:hover {
+        background: #3053d5;
+      }
+      #soundTest svg {
+        width: 15px;
+      }
+      #soundPanel summary {
+        cursor: pointer;
+        justify-content: space-between;
+        color: #656d80;
+        font-size: 13px;
+        padding: 14px 0 1px;
+        list-style: none;
+      }
+      #soundPanel summary::-webkit-details-marker {
+        display: none;
+      }
+      #soundPanel summary svg {
+        width: 16px;
+        transition: transform 0.2s;
+      }
+      #soundPanel details[open] summary svg {
+        transform: rotate(180deg);
+      }
+      #soundMessage:empty {
+        display: none;
+      }
+      #resetAudio {
+        padding-left: 0;
+      }
+      #soundPanel details p {
+        margin-bottom: 3px;
+      }
+      #art {
+        transform-origin: 50% 75%;
+        opacity: 0.56;
+      }
+      :root {
+        --ink: #202433;
+        --blue: #4267ea;
+        --line: #e7eaf1;
+        --soft: #ebf1ff;
+      }
+      aside {
+        background: #f8f9fc;
+      }
+      .nav .right {
+        font-size: 11px;
+        opacity: 0.8;
+      }
+      .nav:hover .right {
+        opacity: 1;
+      }
+      #patterns .pat.on:after {
+        display: none;
+      }
+      #patterns .pat.on {
+        background: color-mix(in srgb, var(--tint) 88%, #fff);
+      }
+      #patterns .pat {
+        padding-left: 7px;
+        gap: 10px;
+      }
+      .track:not(.active) {
+        background: #fdfdff;
+      }
+      .track .mixbtn {
+        gap: 6px;
+      }
+      .clip {
+        border-radius: 6px;
+      }
+      .clip.selected {
+        outline-width: 1.5px;
+      }
+      .trackName {
+        font-weight: 570;
+      }
+      .title {
+        font-weight: 630;
+      }
+      .bar .tools .b {
+        color: #697083;
+      }
+      .bar .tools .b.on {
+        color: var(--blue);
+      }
+      .bar .zoom input {
+        width: 66px;
+        --slider: #81899b;
+      }
+      #choose {
+        background: #f4f6fa;
+        border: 0;
+      }
+      #roll .note {
+        border-radius: 3px;
+      }
+      @media (min-width: 1251px) {
+        .bar {
+          padding-inline: 25px;
+        }
+        .bar .tools {
+          padding-left: 7px;
+        }
+        .bar .controls {
+          gap: 18px;
+        }
+      }
+      @media (max-width: 1250px) {
+        #volume {
+          width: 36px;
+          padding: 0;
+        }
+        #volume span {
+          display: none;
+        }
+        header > .line {
+          gap: 6px;
+        }
+      }
+      @media (max-width: 1160px) {
+        .history {
+          display: none;
+        }
+      }
+      @media (max-width: 860px) {
+        #metro {
+          display: none;
+        }
+      }
+      @media (max-width: 760px) {
+        #volume {
+          width: 32px;
+          height: 32px;
+          border-radius: 9px;
+        }
+        header > .line {
+          gap: 4px;
+        }
+      }
+      @media (max-width: 560px) {
+        #volume {
+          background: transparent;
+          width: 28px;
+        }
+        header > .line {
+          gap: 3px;
+        }
+        #volume svg {
+          width: 18px;
+          height: 18px;
+        }
+        .project {
+          max-width: 85px;
+        }
+      }
+      @media (max-width: 359px) {
+        .project {
+          max-width: 65px;
+        }
+        #dlg:has(#soundPanel) {
+          padding-inline: 16px;
+        }
+      }
+      @media (min-width: 1121px) {
+        .bar .zoom {
+          gap: 1px;
+          position: relative;
+          border-radius: 8px;
+        }
+        .bar .zoom input {
+          width: 52px;
+          opacity: 0;
+          transition: opacity 0.15s ease;
+        }
+        .bar .zoom:after {
+          content: attr(data-scale);
+          pointer-events: none;
+          position: absolute;
+          inset: 0 23px;
+          display: grid;
+          place-items: center;
+          color: #646c80;
+          font-size: 12px;
+          transition: opacity 0.15s ease;
+        }
+        .bar .zoom:hover:after,
+        .bar .zoom:focus-within:after {
+          opacity: 0;
+        }
+        .bar .zoom:hover input,
+        .bar .zoom:focus-within input {
+          opacity: 1;
+        }
+        .bar .zoom:hover {
+          background: #f6f7fb;
+        }
+      }
+      @media (min-width: 971px) {
+        .scroll > .label:first-child {
+          display: none;
+        }
+        .scroll {
+          padding-top: 17px;
+        }
+        .scroll > hr {
+          margin-block: 17px;
+        }
+        .label {
+          font-size: 13px;
+          color: #737c91;
+        }
+        .nav {
+          height: 42px;
+        }
+        .nav .right {
+          opacity: 0;
+          transition: opacity 0.15s;
+        }
+        .nav:hover .right,
+        .nav:focus-visible .right {
+          opacity: 1;
+        }
+        #patterns .pat {
+          height: clamp(40px, 5.3vh, 50px);
+        }
+        .mixbtn .b:not(.on) {
+          color: #858da0;
+        }
+        .bar .select:not(#choose) {
+          color: #596178;
+        }
+        #arr .corner {
+          padding-left: 21px;
+        }
+        .bar .tools {
+          gap: 5px;
+        }
+      }
+      #soundTest:disabled {
+        opacity: 0.85;
+      }
+      #soundPanel #soundMessage {
+        margin: 10px auto 0;
+      }
+      #soundPanel .outputItem svg {
+        width: 18px;
+        height: 18px;
+      }
+      #soundPanel .outputItem:not(.current) svg {
+        color: #717989;
+      }
+      @media (max-width: 355px) {
+        header .transport {
+          gap: 0;
+        }
+        #showSide {
+          width: 24px;
+        }
+        .counter {
+          padding: 0 3px;
+        }
+        .project {
+          max-width: 60px;
+        }
+        header > .line {
+          gap: 1px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1691,7 +2138,7 @@
         <button class="b" id="metro" data-i="metronome" title="Метроном"></button>
       </div>
       <div class="line">
-        <button class="b" id="volume" data-i="volume-2" title="Громкость"></button
+        <button class="b" id="volume" title="Звук" aria-haspopup="dialog"></button
         ><button id="export" class="primary" data-i="arrow-down-to-line" title="Экспорт">
           <span class="exportText">Экспорт</span>
         </button>
@@ -1791,6 +2238,16 @@
     <script>
       'use strict';
       const icons = {
+          laptop:
+            '<svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2zm2.054 10.987H3.946"/></svg>',
+          speaker:
+            '<svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M12 6h.01"/><circle cx="12" cy="14" r="4"/><path d="M12 14h.01"/></g></svg>',
+          bluetooth:
+            '<svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m7 7l10 10l-5 5V2l5 5L7 17"/></svg>',
+          'refresh-cw':
+            '<svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12a9 9 0 0 1 9-9a9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5m5 4a9 9 0 0 1-9 9a9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></g></svg>',
+          'rotate-ccw':
+            '<svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 9-9a9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></g></svg>',
           'folder-open':
             '<svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m6 14l1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>',
           'sliders-vertical':
@@ -2298,6 +2755,8 @@
             surf = $(id + 'surface');
           range(v);
           let scale = 2 ** (v.value / 3);
+          v.parentElement.dataset.scale = Math.round(scale * 100) + '%';
+          v.setAttribute('aria-valuetext', v.parentElement.dataset.scale);
           surf.style.width = 100 * scale + '%';
           surf.style.minWidth = (id === 'a' ? data.bars * 43 : 590) * scale + 'px';
           v.previousElementSibling.disabled = v.value === '0';
@@ -2348,13 +2807,41 @@
         render();
         document.body.classList.remove('drawer');
       }
-      let ctx, bus, next, start, clock, frame;
-      function init() {
-        if (!ctx) ctx = new AudioContext();
-        if (ctx.state !== 'running') ctx.resume();
+      // A single monitor chain serves the timeline, keys, metronome and test notes.
+      // The offline renderer is deliberately independent of playback hardware.
+      const AudioEngine = window.AudioContext || window.webkitAudioContext;
+      const devices = navigator.mediaDevices;
+      const nativeSink = !!AudioEngine?.prototype.setSinkId;
+      const mediaSink =
+        !!window.HTMLMediaElement?.prototype.setSinkId &&
+        !!AudioEngine?.prototype.createMediaStreamDestination;
+      const canRoute = nativeSink || mediaSink;
+      let ctx, bus, next, start, clock, frame, monitor, analyser, bridge, player;
+      let selectedId = canRoute ? getLocal('speaker') || '' : '';
+      let savedLabel = selectedId ? getLocal('speakerLabel') || '' : '';
+      let restorePending = !!selectedId;
+      function remember(id) {
+        selectedId = id;
+        restorePending = false;
+        savedLabel = id ? knownOutputs.find((d) => d.deviceId === id)?.originalLabel || '' : '';
+        saveLocal('speaker', id);
+        saveLocal('speakerLabel', savedLabel);
       }
-      function output(c) {
-        let gain = c.createGain(),
+      let knownOutputs = [],
+        connectedId = '',
+        choiceBusy = false,
+        scanNumber = 0;
+      let preparing = null,
+        requestNumber = 0,
+        testNumber = 0,
+        unplugTimer = 0,
+        meterFrame = 0;
+      let statusText = '',
+        signal = 0,
+        lastMeter = 0;
+      const sampleWindow = new Float32Array(1024);
+      function output(c, target = c.destination) {
+        const gain = c.createGain(),
           lim = c.createDynamicsCompressor();
         lim.threshold.value = -10;
         lim.ratio.value = 5;
@@ -2362,9 +2849,426 @@
         lim.release.value = 0.18;
         gain.gain.value = master;
         gain.connect(lim);
-        lim.connect(c.destination);
+        lim.connect(target);
         return gain;
       }
+      function noteStatus(text, alert = false) {
+        statusText = text;
+        if ($('soundMessage') && dlg.open) {
+          $('soundMessage').textContent = text;
+          $('soundMessage').classList.toggle('warn', alert);
+        } else if (text) toast(text);
+      }
+      function audioFail(error) {
+        let text = 'Звук не запустился. Открой «Звук» и перезапусти аудио.';
+        if (error?.name === 'NotAllowedError')
+          text = 'Браузер не разрешил вывод. Проверь доступ к звуку или выбери системный выход.';
+        if (error?.name === 'NotFoundError') {
+          if (restorePending) remember('');
+          renderSoundButton();
+          drawOutputs();
+          text = 'Устройство недоступно. Выбери другой выход в меню «Звук».';
+        }
+        if (error?.name === 'NotSupportedError')
+          text = 'Этот браузер не поддерживает такой выход. Выбери системный.';
+        noteStatus(text, true);
+      }
+      function outputName(id) {
+        const item = knownOutputs.find((d) => d.deviceId === id);
+        return id ? item?.label || savedLabel || 'Выбранное устройство' : 'Системный выход';
+      }
+      function renderSoundButton() {
+        const b = $('volume');
+        b.innerHTML =
+          icon(!master ? 'volume-x' : selectedId ? 'headphones' : 'volume-2') + '<span>Звук</span>';
+        b.title = 'Звук · ' + outputName(selectedId);
+        b.setAttribute('aria-label', b.title);
+        b.classList.toggle('noSound', !master);
+      }
+      function changeMaster(v) {
+        master = v;
+        if (monitor) monitor.gain.setTargetAtTime(v, ctx.currentTime, 0.012);
+        renderSoundButton();
+      }
+      function meter(now) {
+        if (
+          !playing &&
+          !(dlg.open && $('soundMessage')) &&
+          (signal < 0.005 || now - lastMeter > 3000) &&
+          now - lastMeter > 1000
+        ) {
+          meterFrame = 0;
+          $('art').style.transform = '';
+          return;
+        }
+        const active = ctx?.state === 'running' && analyser;
+        let peak = 0;
+        if (active) {
+          analyser.getFloatTimeDomainData(sampleWindow);
+          for (const v of sampleWindow) peak = Math.max(peak, Math.abs(v));
+        }
+        signal = Math.max(peak, signal * 0.9);
+        const db = 20 * Math.log10(Math.max(0.00001, signal));
+        if ($('meterFill') && dlg.open) {
+          $('meterFill').style.transform = 'scaleX(' + clamp((54 + db) / 54, 0, 1) + ')';
+          $('peakLevel').textContent = (db <= -54 ? '−∞' : Math.round(db)) + ' dB';
+        }
+        if (!calm && innerWidth > 970) $('art').style.transform = 'scaleY(' + (1 + signal * 0.25) + ')';
+        meterFrame = requestAnimationFrame(meter);
+      }
+      function watchAudio() {
+        lastMeter = performance.now();
+        if (!meterFrame) meterFrame = requestAnimationFrame(meter);
+      }
+      function disconnectEngine() {
+        const old = ctx;
+        preparing = null;
+        if (player) {
+          player.pause();
+          player.srcObject = null;
+          player.remove();
+        }
+        if (bridge) bridge.stream.getTracks().forEach((t) => t.stop());
+        ctx = bus = analyser = monitor = bridge = player = null;
+        connectedId = '';
+        if (old && old.state !== 'closed') old.close().catch(() => {});
+      }
+      function makeEngine() {
+        if (!AudioEngine) throw new DOMException('Web Audio', 'NotSupportedError');
+        try {
+          if (navigator.audioSession) navigator.audioSession.type = 'playback';
+        } catch {}
+        const engine = (ctx = new AudioEngine({ latencyHint: 'interactive' }));
+        analyser = engine.createAnalyser();
+        analyser.fftSize = sampleWindow.length;
+        monitor = output(engine, analyser);
+        analyser.connect(engine.destination);
+        engine.addEventListener('statechange', () => {
+          if (ctx !== engine || !playing || choiceBusy || engine.state === 'running') return;
+          stop();
+          noteStatus('Звук приостановлен. Нажми ▶ для продолжения.', true);
+        });
+        engine.addEventListener('error', () => {
+          if (ctx !== engine) return;
+          stop();
+          disconnectEngine();
+          noteStatus('Потеряна связь с аудиовыходом. Выбери устройство в меню «Звук».', true);
+        });
+        engine.addEventListener('sinkchange', () => {
+          if (ctx === engine && !choiceBusy && connectedId && engine.sinkId !== connectedId) outputLost();
+        });
+      }
+      async function setRoute(id) {
+        const engine = ctx;
+        if (connectedId === id) {
+          if (player?.paused && id) await player.play();
+          return;
+        }
+        if (nativeSink) {
+          await engine.setSinkId(id);
+        } else if (mediaSink) {
+          // Media-element routing on browsers without AudioContext.setSinkId.
+          if (!id) {
+            analyser.disconnect();
+            analyser.connect(engine.destination);
+            player?.pause();
+          } else {
+            if (!player) {
+              bridge = engine.createMediaStreamDestination();
+              player = document.createElement('audio');
+              player.hidden = true;
+              player.setAttribute('playsinline', '');
+              player.srcObject = bridge.stream;
+              document.body.append(player);
+            }
+            await player.setSinkId(id);
+            await player.play();
+            if (engine !== ctx) return;
+            analyser.disconnect();
+            analyser.connect(bridge);
+          }
+        } else if (id) throw new DOMException('Sink unavailable', 'NotSupportedError');
+        if (ctx === engine) connectedId = id;
+      }
+      function withDeadline(promise, ms = 4500) {
+        let id;
+        return Promise.race([
+          promise,
+          new Promise((_, reject) => {
+            id = setTimeout(() => reject(new DOMException('Audio timed out', 'TimeoutError')), ms);
+          }),
+        ]).finally(() => clearTimeout(id));
+      }
+      function ready(id = selectedId) {
+        if (preparing) return preparing;
+        if (!ctx || ctx.state === 'closed') makeEngine();
+        const engine = ctx;
+        const wake = engine.state === 'running' ? Promise.resolve() : engine.resume();
+        const route =
+          restorePending && id && id === selectedId && !choiceBusy
+            ? listOutputs().then(() => {
+                if (ctx !== engine) throw new DOMException('Closed', 'AbortError');
+                return setRoute(selectedId);
+              })
+            : setRoute(id);
+        const promise = withDeadline(Promise.all([wake, route]))
+          .then(() => {
+            if (engine !== ctx || engine.state !== 'running')
+              throw new DOMException('Audio interrupted', 'AbortError');
+            watchAudio();
+          })
+          .finally(() => {
+            if (preparing === promise) preparing = null;
+          });
+        preparing = promise;
+        return promise;
+      }
+      function outputLost() {
+        stop();
+        disconnectEngine();
+        remember('');
+        renderSoundButton();
+        drawOutputs();
+        noteStatus('Выход отключён. Пауза. Выбери устройство или нажми ▶ для системного выхода.', true);
+      }
+      function setBusy(value) {
+        choiceBusy = value;
+        if (!dlg.open || !$('soundMessage')) return;
+        all('#outputs button,#findAudio,#soundTest,#refreshAudio,#resetAudio', dlg).forEach(
+          (b) => (b.disabled = value),
+        );
+      }
+      async function chooseOutput(id) {
+        if (choiceBusy) return;
+        setBusy(true);
+        const resumePlaying = playing;
+        stop();
+        noteStatus('Подключение…');
+        try {
+          if (preparing) await preparing.catch(() => {});
+          await ready(id);
+          remember(id);
+          renderSoundButton();
+          drawOutputs();
+          noteStatus('Выбран выход · ' + outputName(id));
+          if (resumePlaying) {
+            setBusy(false);
+            await play();
+            if (playing) noteStatus('Выбран выход · ' + outputName(id));
+          }
+        } catch (e) {
+          disconnectEngine();
+          audioFail(e);
+        } finally {
+          setBusy(false);
+        }
+      }
+      function drawOutputs() {
+        if (!dlg.open || !$('outputs')) return;
+        const entries = [{ deviceId: '', label: 'Системный выход' }, ...(canRoute ? knownOutputs : [])];
+        if (selectedId && !entries.some((d) => d.deviceId === selectedId))
+          entries.push({ deviceId: selectedId, label: 'Сохранённый выход' });
+        const list = $('outputs');
+        list.replaceChildren();
+        for (const d of entries) {
+          const b = document.createElement('button'),
+            chosen = d.deviceId === selectedId;
+          b.className = 'outputItem' + (chosen ? ' current' : '');
+          b.disabled = choiceBusy;
+          b.setAttribute('aria-pressed', String(chosen));
+          const symbol = !d.deviceId
+            ? 'laptop'
+            : /bluetooth|блютуз/i.test(d.label)
+              ? 'bluetooth'
+              : /head|ear|pods|науш|гарнит|buds/i.test(d.label)
+                ? 'headphones'
+                : 'speaker';
+          b.innerHTML =
+            icon(symbol) + '<span class="cut">' + esc(d.label) + '</span>' + (chosen ? icon('check') : '');
+          b.title = d.label;
+          b.onclick = () => chooseOutput(d.deviceId);
+          list.append(b);
+        }
+        if ($('findAudio'))
+          $('findAudio').hidden =
+            !$('allowBlock').hidden || (!!knownOutputs.length && !devices?.selectAudioOutput);
+      }
+      async function listOutputs(checkLost = false, manual = false) {
+        if (!devices?.enumerateDevices || !canRoute) return;
+        const n = ++scanNumber;
+        try {
+          const allDevices = await devices.enumerateDevices();
+          if (n !== scanNumber) return;
+          const items = allDevices.filter(
+            (d) => d.kind === 'audiooutput' && d.deviceId && d.deviceId !== 'default',
+          );
+          knownOutputs = items.map((d, i) => ({
+            deviceId: d.deviceId,
+            label: d.label || 'Аудиовыход ' + (i + 1),
+            originalLabel: d.label,
+          }));
+          // Some local HTML sessions rotate output IDs on each page load.
+          if (restorePending && selectedId && !connectedId && !choiceBusy) {
+            let current = knownOutputs.find((d) => d.deviceId === selectedId);
+            const matches = knownOutputs.filter((d) => savedLabel && d.originalLabel === savedLabel);
+            if (!current && matches.length === 1) current = matches[0];
+            if (current) remember(current.deviceId);
+          }
+          if (
+            checkLost &&
+            connectedId &&
+            !choiceBusy &&
+            !knownOutputs.some((d) => d.deviceId === connectedId)
+          ) {
+            outputLost();
+          } else if (manual)
+            noteStatus(
+              knownOutputs.length
+                ? 'Список устройств обновлён.'
+                : 'Браузер показывает только системный выход.',
+            );
+          renderSoundButton();
+          drawOutputs();
+        } catch (e) {
+          if (manual) noteStatus('Список недоступен. Попробуй системный выход.', true);
+        }
+      }
+      devices?.addEventListener?.('devicechange', () => {
+        clearTimeout(unplugTimer);
+        unplugTimer = setTimeout(() => listOutputs(true), 350);
+      });
+      async function discover() {
+        if (devices?.selectAudioOutput) {
+          try {
+            const choice = await devices.selectAudioOutput();
+            if (!dlg.open || !$('outputs')) return;
+            const id = choice.deviceId === 'default' ? '' : choice.deviceId;
+            if (id && !knownOutputs.some((d) => d.deviceId === id))
+              knownOutputs.push({
+                deviceId: id,
+                label: choice.label || 'Аудиовыход',
+                originalLabel: choice.label,
+              });
+            await chooseOutput(id);
+          } catch (e) {
+            noteStatus(
+              e.name === 'NotAllowedError'
+                ? 'Выбор отменён или доступ запрещён.'
+                : 'Не удалось открыть список. Доступен системный выход.',
+              true,
+            );
+          }
+          return;
+        }
+        $('allowBlock').hidden = false;
+        $('findAudio').hidden = true;
+      }
+      async function requestLabels(e) {
+        const b = e.currentTarget;
+        b.disabled = true;
+        let stream;
+        try {
+          stream = await devices.getUserMedia({ audio: true, video: false });
+          const guard = setTimeout(() => stream.getTracks().forEach((t) => t.stop()), 1500);
+          if (!b.isConnected || !dlg.open) return;
+          await listOutputs(false, true);
+          clearTimeout(guard);
+        } catch (err) {
+          if (b.isConnected && dlg.open)
+            noteStatus(
+              err.name === 'NotFoundError'
+                ? 'Микрофон не найден. Смени выход в системе.'
+                : 'Доступ не получен. Можно выбрать устройство в настройках системы.',
+              true,
+            );
+        } finally {
+          stream?.getTracks().forEach((t) => t.stop());
+          if (b.isConnected) {
+            b.disabled = false;
+            $('allowBlock').hidden = true;
+            drawOutputs();
+          }
+        }
+      }
+      async function testSound() {
+        if (!master) {
+          noteStatus('Громкость на нуле. Передвинь ползунок вправо.', true);
+          return;
+        }
+        const button = $('soundTest'),
+          run = ++testNumber;
+        button.disabled = true;
+        try {
+          await ready();
+          if (!button.isConnected || !dlg.open || testNumber !== run) return;
+          const time = ctx.currentTime + 0.03;
+          for (const [index, pitch] of [64, 67, 71].entries())
+            voice(ctx, monitor, 0, pitch, time + index * 0.23, 0.23, 0.55);
+          noteStatus('Проверка · три ноты');
+          await new Promise((resolve) => setTimeout(resolve, 1100));
+          if (!button.isConnected || !dlg.open || testNumber !== run) return;
+          if (!ctx || ctx.state !== 'running' || ctx.currentTime <= time)
+            noteStatus('Звук приостановлен. Перезапусти аудио.', true);
+          else noteStatus('Не слышно? Проверь выбранный выход и громкость устройства.');
+        } catch (e) {
+          if (run === testNumber) {
+            stop();
+            disconnectEngine();
+            audioFail(e);
+          }
+        } finally {
+          if (button.isConnected) button.disabled = choiceBusy;
+        }
+      }
+      function soundPanel() {
+        const canFind = canRoute && (devices?.selectAudioOutput || devices?.getUserMedia);
+        modal(
+          'Звук',
+          `<div id="soundPanel">
+    <div class="outputHeading">Устройство вывода
+    ${canRoute && devices?.enumerateDevices ? '<button class="b right" id="refreshAudio" title="Обновить список" aria-label="Обновить список">' + icon('refresh-cw') + '</button>' : ''}</div>
+    <div id="outputs"></div>
+    ${canFind ? '<button id="findAudio">' + icon('plus') + 'Найти устройства</button>' : ''}
+    <div id="allowBlock" hidden>
+      <p>Для списка устройств браузер может запросить микрофон. Takt отключит его сразу после поиска. Звук не записывается и никуда не отправляется.</p>
+      <button id="allowAudio">Разрешить поиск</button><button id="skipAudio">Отмена</button>
+    </div>
+    ${!canFind && !knownOutputs.length ? '<p>Для смены выхода выбери наушники или колонку в настройках звука устройства.</p>' : ''}
+    <hr/>
+    <label>${icon('volume-2')}<span>Громкость</span>${level('mainVolume', master)}<span class="amount">${Math.round(master * 100)}%</span></label>
+    <div class="meterLine"><div class="soundMeter"><div id="meterFill"></div></div><span id="peakLevel">−∞ dB</span></div>
+    <button class="primary" id="soundTest">${icon('play-fill')}Проверить звук</button>
+    <p id="soundMessage" role="status"></p>
+    <details><summary>Нет звука?${icon('chevron-down')}</summary>
+    <p>Подключи устройство в системе и обнови список. Если шкала движется, проверь громкость вкладки и выход браузера в системном микшере. Если шкала стоит, перезапусти аудио.</p>
+    <button id="resetAudio">${icon('rotate-ccw')}Перезапустить аудио</button></details>
+  </div>`,
+        );
+        $('soundMessage').textContent = statusText;
+        if ($('findAudio')) $('findAudio').onclick = discover;
+        if ($('refreshAudio')) $('refreshAudio').onclick = () => listOutputs(true, true);
+        $('skipAudio').onclick = () => {
+          $('allowBlock').hidden = true;
+          drawOutputs();
+        };
+        $('allowAudio').onclick = requestLabels;
+        $('soundTest').onclick = testSound;
+        $('resetAudio').onclick = async () => {
+          stop();
+          disconnectEngine();
+          await chooseOutput('');
+          if (ctx) noteStatus('Аудио перезапущено. Выбран системный выход.');
+        };
+        bindLevel('mainVolume', (v) => {
+          changeMaster(v);
+          noteStatus(v ? '' : 'Громкость на нуле.', !v);
+        });
+        drawOutputs();
+        listOutputs();
+        setBusy(choiceBusy);
+        watchAudio();
+      }
+
       const samples = new WeakMap();
       function voice(c, out, k, p, time, dur, vol) {
         let hz = 440 * 2 ** ((p - 69) / 12);
@@ -2470,7 +3374,7 @@
           next++;
         }
       }
-      let lastArt = 0;
+
       const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
       function animate(t) {
         if (!playing) return;
@@ -2481,33 +3385,52 @@
         }
         pos = x % (data.bars * 16);
         updateHead();
-        if (!calm && t - lastArt > 40 && innerWidth > 970) {
-          $('art').style.transform = 'scaleY(' + (1 + Math.sin(x * 0.36) * 0.055) + ')';
-          lastArt = t;
-        }
+
         frame = requestAnimationFrame(animate);
       }
       function sync() {
         if (!playing) return;
         if (bus) bus.disconnect();
-        bus = output(ctx);
+        bus = ctx.createGain();
+        bus.connect(monitor);
         next = Math.ceil(pos - 0.00001);
         start = ctx.currentTime + 0.022 - (pos * 15) / data.bpm;
         plan();
       }
-      function play() {
-        init();
-        playing = true;
-        sync();
-        $('play').innerHTML = icon('pause-fill');
-        clock = setInterval(plan, 25);
-        frame = requestAnimationFrame(animate);
+      async function play() {
+        if (playing || choiceBusy) return;
+        const call = ++requestNumber;
+        $('play').setAttribute('aria-busy', 'true');
+        try {
+          await ready();
+          if (call !== requestNumber) return;
+          playing = true;
+          sync();
+          $('play').innerHTML = icon('pause-fill');
+          clock = setInterval(plan, 25);
+          frame = requestAnimationFrame(animate);
+          if (!master) noteStatus('Громкость на нуле. Открой меню «Звук».', true);
+          else if (!data.tracks.some((t) => audible(t) && t.vol > 0 && t.notes.length && t.clips.length))
+            noteStatus('Нет звучащих дорожек. Проверь ноты, клипы и микшер.', true);
+          else noteStatus('');
+        } catch (err) {
+          if (call !== requestNumber) return;
+          stop();
+          disconnectEngine();
+          audioFail(err);
+        } finally {
+          if (call === requestNumber) $('play').removeAttribute('aria-busy');
+        }
       }
       function stop(reset = false) {
+        requestNumber++;
+        testNumber++;
+        $('play').removeAttribute('aria-busy');
         playing = false;
         clearInterval(clock);
         cancelAnimationFrame(frame);
         if (bus) bus.disconnect();
+        bus = null;
         $('play').innerHTML = icon('play-fill');
         if (reset) {
           pos = 0;
@@ -2521,7 +3444,7 @@
         updateHead();
         sync();
       }
-      $('play').onclick = () => (playing ? stop() : play());
+      $('play').onclick = () => (playing || $('play').hasAttribute('aria-busy') ? stop() : play());
       $('stop').onclick = () => stop(true);
       $('back').onclick = () => seek(0);
       function arm(a) {
@@ -2552,9 +3475,17 @@
         updateHead();
         sync();
       };
-      function audition(p, k = track().k, len = 0.32, v = 0.78) {
-        init();
-        voice(ctx, ctx.destination, k, p, ctx.currentTime, len, v * master * 0.85);
+      async function audition(p, k = track().k, len = 0.32, v = 0.78) {
+        if (choiceBusy) return;
+        try {
+          await ready();
+          voice(ctx, monitor, k, p, ctx.currentTime, len, v * 0.85);
+        } catch (e) {
+          stop();
+          disconnectEngine();
+          audioFail(e);
+          return;
+        }
         let key = document.querySelector('[data-key="' + p + '"]');
         if (key) {
           key.classList.add('lit');
@@ -2646,6 +3577,10 @@
         let z = $(id + 'z'),
           view = $(id + 'view');
         z.oninput = resize;
+        z.ondblclick = () => {
+          z.value = 0;
+          resize();
+        };
         z.previousElementSibling.onclick = () => {
           z.stepDown();
           resize();
@@ -3095,10 +4030,10 @@
           sync();
         };
       }
-      function mix(onlyMaster = false) {
-        let ts = onlyMaster ? [] : data.tracks;
+      function mix() {
+        let ts = data.tracks;
         modal(
-          onlyMaster ? 'Громкость' : 'Микшер',
+          'Микшер',
           ts
             .map(
               (t, i) =>
@@ -3120,8 +4055,10 @@
             level('master', master) +
             '<span class="sm" style="width:35px">' +
             Math.round(master * 100) +
-            '%</span></label>',
+            '%</span></label><hr>' +
+            item('mixSound', 'volume-2', 'Звук', 'Выход и проверка'),
         );
+        $('mixSound').onclick = soundPanel;
         let changed = false;
         ts.forEach((t, i) =>
           bindLevel('vol' + i, (v) => {
@@ -3132,14 +4069,11 @@
             t.vol = v;
           }),
         );
-        bindLevel('master', (v) => {
-          master = v;
-          if (bus) bus.gain.setTargetAtTime(v, ctx.currentTime, 0.02);
-          $('volume').innerHTML = icon(v ? 'volume-2' : 'volume-x');
-        });
+        bindLevel('master', changeMaster);
       }
       $('mixer').onclick = $('mix2').onclick = () => mix();
-      $('volume').onclick = () => mix(true);
+      $('volume').onclick = soundPanel;
+      renderSoundButton();
       function saveLocal(k, v) {
         try {
           localStorage.setItem('takt.' + k, v);
@@ -3178,6 +4112,7 @@
             '></label><label>Повтор трека<input type="checkbox" id="repeat" ' +
             (loop ? 'checked' : '') +
             '></label><hr>' +
+            item('settingsAudio', 'volume-2', 'Звук', 'Устройство вывода') +
             item('help', 'circle-help', 'Как играть') +
             item('about', 'audio-lines', 'О Takt'),
         );
@@ -3185,6 +4120,7 @@
         $('met').onchange = () => $('metro').click();
         $('repeat').onchange = () => $('loop').click();
         $('help').onclick = help;
+        $('settingsAudio').onclick = soundPanel;
         $('about').onclick = () => {
           modal(
             'Takt',
@@ -3374,7 +4310,7 @@
             document.querySelector('#' + document.body.dataset.full + ' .expand').click();
           document.body.classList.remove('drawer');
         }
-        let action = { KeyI: 'instruments', KeyM: 'mixer', KeyP: 'library' }[e.code];
+        let action = { KeyO: 'volume', KeyI: 'instruments', KeyM: 'mixer', KeyP: 'library' }[e.code];
         if (action) $(action).click();
         let k = 'AWSEDFTGYHUJK'.indexOf(e.code.slice(3));
         if (e.code.startsWith('Key') && k >= 0) press(low + k);
